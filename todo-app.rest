@@ -1,0 +1,28 @@
+### 
+POST http://localhost:5000/auth/login 
+Content-Type: application/json
+
+{
+    "username": "dasdasd",
+    "password": "testpassword"
+}
+###
+POST http://localhost:5000/auth/register 
+Content-Type: application/json
+
+{
+    "username": "dasdasd",
+    "password": "testpassword"
+}
+###
+POST http://localhost:5000/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzYwOTY5Njg2LCJleHAiOjE3NjEwNTYwODZ9.yZnd_Y8rgaQozB0Usrm_HHanpoPVaRf94WBlZ02nu9A
+Content-Type: application/json
+
+{
+    "task": "Learn JWT Authentication"
+}
+###
+GET http://localhost:5000/todos
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6MSwiaWF0IjoxNzYwOTY5Njg2LCJleHAiOjE3NjEwNTYwODZ9.yZnd_Y8rgaQozB0Usrm_HHanpoPVaRf94WBlZ02nu9A
+
